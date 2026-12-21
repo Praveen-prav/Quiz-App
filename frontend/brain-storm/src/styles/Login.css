@@ -1,0 +1,100 @@
+.login-container-1 {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgreen;
+}
+
+.login-container-2 {
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-rows: 1fr 2fr 5px;
+    border: solid black 1px;
+    width: 450px;
+    padding: 0 5% 5% 5%;
+    justify-content: center;
+    border-radius: 10px;
+    gap: 20px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.359);
+    border: none;
+}
+
+#login-title {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    font-size: 3rem;
+    color: #333;
+}
+
+#credFrom {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-input {
+    width: 250px;
+    height: 50px;
+    border: none;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.359);
+    border-radius: 5px;
+    outline: none;
+    padding: 0 9px;
+    font-size: 1rem;
+}
+
+.login-input:focus {
+    border: 2px solid #4CAF50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.5);
+}
+
+#login-button {
+    margin-top: 20%;
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: lightseagreen;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#login-button:hover {
+    background-color: rgb(16, 88, 85);
+    transform: scale(1.05);
+}
+
+#sign-up {
+    margin-bottom: 5px;
+}
+
+.signUp {
+    color: lightseagreen;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.signUp:hover {
+    text-decoration: underline;
+}
+
+.login-container-2 {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
